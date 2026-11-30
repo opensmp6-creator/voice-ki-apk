@@ -22,7 +22,6 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           api-level: 36
-          target: default
 
       - name: Build Debug APK
         run: |
