@@ -1,0 +1,9 @@
+{
+  "appId": "com.vorixsmp.voiceki",
+  "appName": "VoiceKI",
+  "webDir": "www",
+  "server": {
+    "url": "https://voice.vorixsmp.com",
+    "cleartext": false
+  }
+}

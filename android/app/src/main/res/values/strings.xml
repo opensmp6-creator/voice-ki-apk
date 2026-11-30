@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VoiceKI</string>
+    <string name="title_activity_main">VoiceKI</string>
+    <string name="package_name">com.vorixsmp.voiceki</string>
+    <string name="custom_url_scheme">com.vorixsmp.voiceki</string>
+</resources>
